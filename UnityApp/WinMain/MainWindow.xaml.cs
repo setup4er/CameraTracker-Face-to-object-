@@ -15,7 +15,7 @@ namespace WinMain
     {
 
 
-        private const string ABOUT_LINK = "https://github.com/andrrreeeasbros/work-project";
+        private const string ABOUT_LINK = "https://github.com/setup4er/CameraTracker-Face-to-object-/";
         private bool _isConsoleVisible = false;
 
         public MainWindow()
